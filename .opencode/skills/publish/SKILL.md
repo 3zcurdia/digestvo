@@ -89,4 +89,5 @@ script touches git only when no files are given.
 
 Paste the `REPORT` blocks from Steps 2 to 4. Then add: the commit landed on
 `main`, the deploy conclusion, and which posts were announced (or why none
-were). Finish with: `/` lists the latest 10 posts, `/posts` all of them.
+were). Finish with: `/` shows the latest edition, `/posts` lists every
+edition by day.

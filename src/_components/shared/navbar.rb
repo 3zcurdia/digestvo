@@ -1,6 +1,6 @@
 class Shared::Navbar < Bridgetown::Component
   # Collection members don't nest under their index page's URL on this site —
-  # posts live at /updates/YYYY/MM/DD/slug/ while the listing lives at /posts/
+  # posts live at /digest/YYYY/MM/DD/slug/ while the archive lives at /posts/
   # — so those nav items match on the collection label instead.
   COLLECTION_SECTIONS = { "/posts" => "posts" }.freeze
 

@@ -34,9 +34,9 @@ layout: default
 
     <div class="flex mt-5 items-center justify-between">
       <div class="flex flex-wrap gap-5">
-        <time class="font-meta text-sm leading-[1.6] text-muted-color" datetime="<%= resource.date.strftime('%Y-%m-%d') %>">
-          <%= l(resource.date, format: :long) %>
-        </time>
+        <a class="link-plain font-meta text-sm leading-[1.6] text-muted-color focus-visible:text-action-color focus-ring" href="<%= relative_url Editions.path(resource.date.to_date) %>">
+          <time datetime="<%= resource.date.strftime('%Y-%m-%d') %>"><%= l(resource.date, format: :long) %></time>
+        </a>
         <%= render sources %>
       </div>
       <%= render share %>

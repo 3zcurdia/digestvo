@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<%# One publication day, as its own page. The builder writes the date into
+    front matter and this layout does the filtering — the same split
+    tag.erb and Builders::TagArchives use, so "which stories belong to this
+    day" is decided in exactly one place. %>
+<%
+  date = Date.iso8601(data.edition_date)
+  edition = Editions.index(collections.posts.resources).find { |entry| entry[:date] == date }
+  posts = edition ? edition[:posts] : []
+%>
+
+<%# Out of the search index: the panel on /posts promises stories, and a date
+    heading is not one — the stories themselves are already indexed on their
+    own post pages, so a day page would only add a near-empty hit. %>
+<article data-pagefind-ignore="all">
+  <header class="mb-8 border-b border-border-color pb-6">
+    <h1 class="m-0 font-serif text-[clamp(2rem,1.35rem_+_2.6vw,3rem)] leading-[1.08] font-bold tracking-[-0.02em] text-balance text-heading-color"><%= data.title %></h1>
+    <% if data.summary %>
+      <p class="mt-4 mb-0 text-[1.3rem] leading-[1.45] italic text-body-color"><%= data.summary %></p>
+    <% end %>
+  </header>
+
+  <%= render Shared::PostList.new(posts: posts, lead: true, grouped: false) %>
+
+  <%= render Shared::DayPager.new(posts: collections.posts.resources, date: date) %>
+</article>

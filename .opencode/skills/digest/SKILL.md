@@ -103,7 +103,8 @@ bundle exec rake deploy
 
 Paste the `REPORT` block from Step 3. Then add: whether the build passed,
 which rows the user kept, and any `SKIPPED` or screenshot capture lines from
-this phase. Finish with: `/` lists the latest 10 posts, `/posts` all of them.
+this phase. Finish with: `/` shows the latest edition, `/posts` lists every
+edition by day.
 
 Then say: to translate the new posts run `/translate` with the file paths
 from the REPORT block, or run `/publish` to ship (commit, deploy watch,

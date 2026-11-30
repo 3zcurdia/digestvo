@@ -68,7 +68,7 @@ bundle exec rake deploy
 ## Step 4 — Report
 
 List each file translated plus whether the build passed. Finish with: `/`
-lists the latest 10 posts, `/posts` all of them.
+shows the latest edition, `/posts` lists every edition by day.
 
 ## Reference
 

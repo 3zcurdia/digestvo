@@ -59,4 +59,5 @@ phases.
 End with the publish `REPORT` blocks (commit, deploy conclusion, Telegram
 messages), which rows the user kept and discarded, and any `SOURCE DOWN`,
 `SKIPPED`, `FAILED` or screenshot capture lines from the earlier phases.
-Finish with: `/` lists the latest 10 posts, `/posts` all of them.
+Finish with: `/` shows the latest edition, `/posts` lists every edition by
+day.

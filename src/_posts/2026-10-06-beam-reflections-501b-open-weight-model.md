@@ -3,7 +3,7 @@ layout: post
 title: "Beam: el modelo de pesos abiertos de 501B de Reflection"
 date: 2026-10-06 09:23:08 -0600
 categories: digest
-tags: ["AI Release"]
+tags: ["AI/ML"]
 source_url: "https://reflection.ai/blog/introducing-beam"
 hn_url: "https://news.ycombinator.com/item?id=49969183"
 share_text: "501B de parámetros, pesos abiertos, contexto de 1M. Beam va por los modelos frontera. #AI"

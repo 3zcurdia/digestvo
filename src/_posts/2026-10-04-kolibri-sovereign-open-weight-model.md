@@ -3,7 +3,7 @@ layout: post
 title: "Kolibri: un modelo soberano de pesos abiertos"
 date:   2026-10-04 00:44:46 -0600
 categories: digest
-tags: ["AI Release"]
+tags: ["AI/ML"]
 source_url: https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/
 hn_url: https://news.ycombinator.com/item?id=49942706
 share_text: "MoE abierto de 78B, contexto de 1M, Apache 2.0… y sabe cuándo callarse. Conozca a Kolibri. #OpenWeights"

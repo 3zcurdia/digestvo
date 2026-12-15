@@ -3,7 +3,7 @@ layout: post
 title: "Claude Haiku 5.5"
 date: 2026-10-08 10:53:43 -0600
 categories: digest
-tags: ["AI Release"]
+tags: ["AI/ML"]
 source_url: "https://www.anthropic.com/claude-haiku-5-5"
 hn_url: "https://news.ycombinator.com/item?id=49996437"
 share_text: "Haiku 5.5: 75% más barato, supera a GPT-6 Luna en benchmarks agénticos. Llegó la era subagente. #Claude"

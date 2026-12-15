@@ -7,7 +7,6 @@ than perfect fit.
 
 | Category | Use it for |
 |---|---|
-| `AI Release` | AI model updates, LLM new version release, new AI/ML model |
 | `AI/ML` | Models, training, inference, agents, AI tooling, AI policy incidents |
 | `Dev Tools` | Languages, frameworks, editors, testing, developer experience |
 | `Security & Privacy` | Vulnerabilities, breaches, tracking, encryption, surveillance |

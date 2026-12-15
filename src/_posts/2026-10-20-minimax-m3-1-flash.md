@@ -3,7 +3,7 @@ layout: post
 title: "MiniMax M3.1 Flash"
 date: 2026-10-20 09:10:22 -0600
 categories: digest
-tags: ["AI Release"]
+tags: ["AI/ML"]
 source_url: "https://www.minimax.io/blog/minimax-m31f"
 hn_url: "https://news.ycombinator.com/item?id=50154540"
 share_text: "MiniMax promete 73.7% en código 70% más barato — HN dice que Space Bunny ya falló en uso real"
